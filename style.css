@@ -1,0 +1,599 @@
+/* Configurações gerais */
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+html {
+ scroll-behavior: smooth;
+}
+
+body {
+ background-color: #0f0f14;
+ color: #ffffff;
+ font-family: Arial, sans-serif;
+}
+
+a {
+ text-decoration: none;
+ color: inherit;
+}
+
+/* Cabeçalho */
+header {
+ width: 100%;
+ background-color: #171927;
+ border-bottom: 1px solid #30334d;
+}
+
+.cabecalho {
+ max-width: 1220px;
+ height: 112px;
+ margin: auto;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+}
+
+.logo {
+ font-size: 28px;
+ font-weight: bold;
+}
+
+.logo span {
+ color: #a78bfa;
+}
+
+nav {
+ display: flex;
+ gap: 45px;
+}
+
+nav a {
+ color: #aeb0c5;
+ font-size: 17px;
+ letter-spacing: 1px;
+}
+
+nav a:hover {
+ color: #a78bfa;
+}
+
+.disponivel {
+ color: #b9e7c8;
+ font-size: 15px;
+}
+
+.disponivel i {
+ display: inline-block;
+ width: 9px;
+ height: 9px;
+ margin-right: 7px;
+ border-radius: 50%;
+ background-color: #4ade80;
+}
+
+/* Início */
+#inicio {
+ max-width: 1220px;
+ min-height: 720px;
+ margin: auto;
+ padding: 145px 0 100px;
+ display: flex;
+ justify-content: space-between;
+ position: relative;
+ border-bottom: 1px solid #30334d;
+}
+
+.inicio-texto {
+ position: relative;
+ z-index: 1;
+}
+
+.subtitulo {
+ color: #a78bfa;
+ font-size: 17px;
+ font-weight: bold;
+ letter-spacing: 2px;
+}
+
+#inicio h1 {
+ margin-top: 35px;
+ font-size: 66px;
+}
+
+#inicio h2 {
+ margin-top: 20px;
+ color: #a78bfa;
+ font-size: 66px;
+ line-height: 1.15;
+}
+
+.descricao {
+ margin-top: 28px;
+ color: #c4c5d4;
+ font-size: 24px;
+ line-height: 1.5;
+}
+
+.botao {
+ display: inline-block;
+ margin-top: 35px;
+ padding: 20px 25px;
+ background-color: #30264a;
+ border: 1px solid #a78bfa;
+ border-radius: 4px;
+ color: #ffffff;
+ font-size: 18px;
+}
+
+.botao span {
+ margin-left: 25px;
+ color: #a78bfa;
+}
+
+.botao:hover {
+ background-color: #40315f;
+}
+
+.inicio-arte {
+ width: 430px;
+ height: 520px;
+ margin-top: 10px;
+ position: relative;
+ background-color: #202237;
+ border: 1px solid #34364d;
+ border-radius: 8px;
+}
+
+.circulo {
+ position: absolute;
+ top: 50%;
+ left: 50%;
+ transform: translate(-50%, -50%);
+ border: 1px solid #514675;
+ border-radius: 50%;
+}
+
+.circulo-grande {
+ width: 330px;
+ height: 330px;
+}
+
+.circulo-medio {
+ width: 250px;
+ height: 250px;
+ background-color: #34304d;
+}
+
+.circulo-pequeno {
+ width: 190px;
+ height: 190px;
+ background-color: #25233b;
+}
+
+.codigo {
+ position: absolute;
+ top: 50%;
+ left: 50%;
+ transform: translate(-50%, -50%);
+ color: #a78bfa;
+ font-size: 55px;
+ font-weight: bold;
+}
+
+.ponto {
+ position: absolute;
+ top: 80px;
+ right: 90px;
+ width: 12px;
+ height: 12px;
+ border-radius: 50%;
+ background-color: #a78bfa;
+}
+
+.ponto-dois {
+ top: auto;
+ right: auto;
+ bottom: 85px;
+ left: 75px;
+}
+
+.rolar {
+ position: absolute;
+ bottom: 25px;
+ left: 0;
+ color: #aeb0c5;
+ font-size: 13px;
+ letter-spacing: 2px;
+}
+
+.rolar span {
+ margin-left: 12px;
+ color: #a78bfa;
+}
+
+/* Títulos das seções */
+#sobre, #tecnologias, #projetos, #contato {
+ max-width: 1220px;
+ margin: auto;
+ padding: 120px 0;
+}
+
+.titulo-secao {
+ margin-bottom: 65px;
+}
+
+.titulo-secao h2 {
+ margin-top: 22px;
+ font-size: 42px;
+}
+
+/* Sobre mim */
+#sobre {
+ border-bottom: 1px solid #30334d;
+}
+
+.sobre-conteudo {
+ display: flex;
+ align-items: center;
+ gap: 70px;
+}
+
+.sobre-cartao {
+ width: 48%;
+ min-height: 310px;
+ padding: 35px;
+ background-color: #202237;
+ border: 1px solid #34364d;
+ border-radius: 5px;
+}
+
+.aspas {
+ color: #a78bfa;
+ font-size: 75px;
+}
+
+.sobre-cartao h3 {
+ margin: 10px 0 20px;
+ font-size: 28px;
+}
+
+.sobre-cartao p, .sobre-texto p {
+ color: #c4c5d4;
+ font-size: 19px;
+ line-height: 1.7;
+}
+
+.sobre-texto {
+ flex: 1;
+}
+
+.sobre-texto p + p {
+ margin-top: 20px;
+}
+
+.sobre-texto .destaque {
+ color: #a78bfa;
+}
+
+/* Tecnologias */
+#tecnologias {
+ border-bottom: 1px solid #30334d;
+}
+
+.lista-tecnologias {
+ display: grid;
+ grid-template-columns: repeat(4, 1fr);
+ gap: 30px;
+}
+
+.tecnologia {
+ min-height: 220px;
+ padding: 28px;
+ background-color: #202237;
+ border: 1px solid #34364d;
+ border-radius: 5px;
+}
+
+.tecnologia .numero {
+ color: #a78bfa;
+ font-size: 17px;
+}
+
+.tecnologia h3 {
+ margin-top: 55px;
+ font-size: 28px;
+}
+
+.tecnologia p {
+ margin-top: 12px;
+ color: #aeb0c5;
+ font-size: 19px;
+}
+
+/* Projetos */
+#projetos {
+ border-bottom: 1px solid #30334d;
+}
+
+.lista-projetos {
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ gap: 30px;
+}
+
+.projeto {
+ background-color: #202237;
+ border: 1px solid #34364d;
+ border-radius: 5px;
+ overflow: hidden;
+}
+
+.projeto-imagem {
+ height: 310px;
+ margin: 18px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ position: relative;
+ background-color: #10111b;
+ border: 1px solid #34364d;
+}
+
+.projeto-imagem > span {
+ position: absolute;
+ top: 18px;
+ left: 20px;
+ color: #a78bfa;
+ font-size: 17px;
+}
+
+.icone-projeto {
+ color: #a78bfa;
+ font-size: 55px;
+ font-weight: bold;
+}
+
+.projeto-texto {
+ padding: 15px 25px 30px;
+}
+
+.projeto-texto h3 {
+ margin: 15px 0;
+ font-size: 28px;
+}
+
+.projeto-texto > p:last-child {
+ color: #c4c5d4;
+ font-size: 19px;
+ line-height: 1.5;
+}
+
+/* Contato */
+#contato {
+ padding-bottom: 140px;
+}
+
+.contato-conteudo {
+ display: grid;
+ grid-template-columns: repeat(3, 1fr);
+ gap: 25px;
+}
+
+.contato-item {
+ min-height: 110px;
+ padding: 22px;
+ display: flex;
+ align-items: center;
+ gap: 15px;
+ background-color: #202237;
+ border: 1px solid #34364d;
+ border-radius: 5px;
+}
+
+.contato-item:hover {
+ border-color: #a78bfa;
+}
+
+.contato-icone {
+ width: 48px;
+ height: 48px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ color: #a78bfa;
+ border: 1px solid #514675;
+}
+
+.contato-item small, .contato-item strong {
+ display: block;
+}
+
+.contato-item small {
+ margin-bottom: 8px;
+ color: #aeb0c5;
+ font-size: 12px;
+ letter-spacing: 1px;
+}
+
+.contato-item strong {
+ font-size: 16px;
+}
+
+.contato-item b {
+ margin-left: auto;
+ color: #a78bfa;
+ font-size: 20px;
+}
+
+/* Rodapé */
+footer {
+ min-height: 112px;
+ padding: 25px max(calc((100% - 1220px) / 2), 30px);
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ background-color: #171927;
+ border-top: 1px solid #30334d;
+}
+
+footer p {
+ color: #aeb0c5;
+ font-size: 16px;
+}
+
+footer p span {
+ color: #a78bfa;
+}
+
+.voltar {
+ color: #aeb0c5;
+ font-size: 13px;
+ letter-spacing: 1px;
+}
+
+/* Ajustes para telas menores */
+@media (max-width: 1300px) {
+ .cabecalho, #inicio, #sobre, #tecnologias, #projetos, #contato {
+  width: 90%;
+ }
+}
+
+@media (max-width: 900px) {
+ .cabecalho {
+  height: auto;
+  min-height: 100px;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 25px 0;
+ }
+
+ nav {
+  order: 3;
+  width: 100%;
+  justify-content: space-between;
+  gap: 12px;
+ }
+
+ nav a {
+  font-size: 13px;
+ }
+
+ #inicio {
+  min-height: auto;
+  padding: 100px 0;
+ }
+
+ #inicio h1, #inicio h2 {
+  font-size: 48px;
+ }
+
+ .inicio-arte {
+  width: 300px;
+  height: 380px;
+ }
+
+ .sobre-conteudo {
+  gap: 30px;
+ }
+
+ .lista-tecnologias {
+  grid-template-columns: repeat(2, 1fr);
+ }
+
+ .contato-conteudo {
+  grid-template-columns: 1fr;
+ }
+}
+
+@media (max-width: 600px) {
+ .cabecalho, #inicio, #sobre, #tecnologias, #projetos, #contato {
+  width: 88%;
+ }
+
+ .disponivel {
+  font-size: 12px;
+ }
+
+ nav {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 15px;
+ }
+
+ nav a {
+  font-size: 11px;
+ }
+
+ #inicio {
+  padding: 75px 0 110px;
+ }
+
+ #inicio h1, #inicio h2 {
+  font-size: 39px;
+ }
+
+ .descricao {
+  font-size: 18px;
+ }
+
+ .inicio-arte {
+  display: none;
+ }
+
+ #sobre, #tecnologias, #projetos, #contato {
+  padding: 85px 0;
+ }
+
+ .titulo-secao h2 {
+  font-size: 32px;
+ }
+
+ .sobre-conteudo {
+  flex-direction: column;
+  align-items: stretch;
+ }
+
+ .sobre-cartao {
+  width: 100%;
+ }
+
+ .lista-tecnologias, .lista-projetos {
+  grid-template-columns: 1fr;
+ }
+
+ .projeto-imagem {
+  height: 220px;
+ }
+
+ footer {
+  padding: 30px 6%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+ }
+}
+
+
+/* Efeitos controlados pelo JavaScript */
+.esconder {
+ opacity: 0;
+ transform: translateY(25px);
+ transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.aparecer {
+ opacity: 1;
+ transform: translateY(0);
+}
+
+nav a.ativo {
+ color: #a78bfa;
+}
+
+@media (prefers-reduced-motion: reduce) {
+ html { scroll-behavior: auto; }
+ .esconder { opacity: 1; transform: none; transition: none; }
+}
